@@ -1,0 +1,5 @@
+.git
+Jenkinsfile
+Dockerfile
+.dockerignore
+.htaccess
